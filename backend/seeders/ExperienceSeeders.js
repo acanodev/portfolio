@@ -8,7 +8,7 @@ const experienceData = [
     start_year: 2022,
     end_year: 2024,
     type: "education",
-    image_url: "/logo_vallbona.png",
+    image_url: "/experience/logo_vallbona.png",
   },
   {
     place: "Escola Lledoner",
@@ -28,7 +28,7 @@ const experienceData = [
         "SharePoint",
     ],
     type: "job",
-    image_url: "https://agora.xtec.cat/ceiplledoner/wp-content/uploads/usu1347/2016/06/logoescola-1.jpg"
+    image_url: "/experience/logo_lledoner.png"
   },
   {
     place: "Institut Carles Vallbona",
@@ -37,7 +37,7 @@ const experienceData = [
     start_year: 2024,
     end_year: 2026,
     type: "education",
-    image_url: "/logo_vallbona.png",
+    image_url: "/experience/logo_vallbona.png",
   },
   {
     place: "Bujaldon Santiago SL",
@@ -66,8 +66,11 @@ const experienceData = [
         "SharePoint"
     ],
     type: "job",
-    image_url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm11Gq59Ah2z4dLISev658iObgXM3T0AYFYQldNcYjE_F8dYQPsYDtMYw&s=10"
+    image_url: "/experience/logo_bujaldon.png"
   },
+  {
+
+  }
 ];
 
 const seedExperience = async () => {
