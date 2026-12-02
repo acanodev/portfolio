@@ -41,7 +41,7 @@ export default function NavBar() {
                 </Link>
               </li>
               <li>
-                <Link className="nav-link text-info" to={"#"}>
+                <Link className="nav-link text-info" to={"/experience"}>
                   <i className="bi bi-journal-code"></i> Experience
                 </Link>
               </li>

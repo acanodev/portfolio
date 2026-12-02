@@ -1,0 +1,22 @@
+.exp-img {
+    width: 100%;
+}
+
+.exp-card-heading {
+    font-size: 115%;
+    font-weight: bold;
+    width: 130%;
+}
+
+.exp-p {
+    width: 130%;
+}
+
+.exp-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    margin: 0 auto;
+}

@@ -5,6 +5,7 @@ import "./App.css";
 import Footer from "./components/Footer/Footer";
 import About from "./views/About/About";
 import Skills from "./views/Skills/Skills";
+import Experience from "./views/Experience/Experience";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/home" element={<Home />}></Route>
           <Route path="/about" element={<About />}></Route>
           <Route path="/skills" element={<Skills />}></Route>
+          <Route path="/experience" element={<Experience />}></Route>
         </Routes>
       </main>
 
