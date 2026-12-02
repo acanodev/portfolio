@@ -7,10 +7,10 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon index.js",
     "seed": "node ./seeders/seed.js",
-    "migrate": "pnpx prisma migrate dev",
-    "migrate:apply": "pnpx prisma migrate deploy",
-    "migrate:reset": "pnpx prisma migrate reset",
-    "generate": "pnpx prisma generate"
+    "migrate": "prisma migrate dev",
+    "migrate:apply": "prisma migrate deploy",
+    "migrate:reset": "prisma migrate reset",
+    "generate": "prisma generate"
   },
   "keywords": [],
   "author": "",
