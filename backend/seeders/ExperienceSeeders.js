@@ -68,9 +68,6 @@ const experienceData = [
     type: "job",
     image_url: "/experience/logo_bujaldon.png"
   },
-  {
-
-  }
 ];
 
 const seedExperience = async () => {
